@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espetinho do JB — Pedidos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <span class="logo">Espetinho <b>do JB</b></span>
+    <span class="slogan">Sabor, boa companhia e o melhor espetinho!</span>
+  </div>
+  <div class="topo-info" id="topo-info"></div>
+</header>
+<nav id="menu">
+  <a href="#/">Início</a>
+  <a href="#/cliente">Cliente</a>
+  <a href="#/cozinha">Cozinha</a>
+  <a href="#/garcom">Garçom</a>
+  <a href="#/delivery">Delivery</a>
+  <a href="#/relatorios">Relatórios</a>
+</nav>
+<div id="aviso-demo" class="aviso-demo" style="display:none">
+  Modo demonstração: os pedidos ficam só neste navegador e não vão para a planilha do Google.
+  Para ligar o banco de dados, cole a URL do Apps Script (/exec) em <code>APPS_SCRIPT_URL</code> no app.js.
+</div>
+<main id="app">Carregando…</main>
+<footer>
+  Espetinho JB · Bairro Inácio Barbosa, Aracaju — Sergipe<br>
+  Pagamento via Pix (copia e cola) · A confirmação do pagamento é manual, no aplicativo do banco.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
